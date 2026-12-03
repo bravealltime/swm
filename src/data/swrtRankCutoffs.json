@@ -1,15 +1,15 @@
 {
   "now": {
-    "nowTime": "2026-12-02 23:52:07",
+    "nowTime": "2026-12-04 04:21:55",
     "c1": {
       "level": 3001,
-      "rank": 60000,
+      "rank": 0,
       "score": 0
     },
     "c2": {
-      "level": 3002,
-      "rank": 60000,
-      "score": 0
+      "level": 3001,
+      "rank": 0,
+      "score": 1
     },
     "c3": {
       "level": 3002,
@@ -23,27 +23,27 @@
     },
     "s2": {
       "level": 3501,
-      "rank": 7580,
-      "score": 1148
+      "rank": 7504,
+      "score": 1168
     },
     "s3": {
       "level": 3502,
-      "rank": 5004,
-      "score": 1203
+      "rank": 5018,
+      "score": 1222
     },
     "g1": {
       "level": 3503,
-      "rank": 1539,
+      "rank": 2529,
       "score": 1300
     },
     "g2": {
       "level": 4001,
-      "rank": 412,
+      "rank": 735,
       "score": 1400
     },
     "g3": {
       "level": 4002,
-      "rank": 153,
+      "rank": 186,
       "score": 1500
     }
   },
