@@ -52,7 +52,7 @@ async function summarizePatch(patchId) {
   const ov = parseJson((await chat({
     system: SYSTEM,
     user: [header, '', 'ข้อความทางการ:', linesOf(entries).slice(0, 24000), '', 'รูปแบบคำตอบ:', OVERVIEW_FORMAT].join(NL),
-    maxTokens: 700, temperature: 0.3, timeoutMs: 90000,
+    maxTokens: 700, temperature: 0.3, timeoutMs: 90000, deadlineMs: 110000,
   })).text);
 
   // 2. one-line notes in chunks
@@ -66,7 +66,7 @@ async function summarizePatch(patchId) {
         const { text } = await chat({
           system: SYSTEM,
           user: attempt ? `${prompt}${NL}${NL}ตอบเป็น JSON object เท่านั้น ขึ้นต้นด้วย { และห้ามมีข้อความอื่น` : prompt,
-          maxTokens: 1400, temperature: attempt ? 0.1 : 0.3, timeoutMs: 90000,
+          maxTokens: 1400, temperature: attempt ? 0.1 : 0.3, timeoutMs: 90000, deadlineMs: 110000,
         });
         notes = parseJson(text);
       } catch (err) {

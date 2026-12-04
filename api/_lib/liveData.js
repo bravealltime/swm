@@ -13,6 +13,7 @@ export const LIVE_SOURCES = {
   'rta-meta': 'src/data/swrtMetaMonsters.json',
   'guardian-meta': 'src/data/swrtGuardianMeta.json',
   patches: 'src/data/balancePatches.json',
+  'patch-details': 'src/data/balancePatchDetails.json',
   'patches-ai': 'src/data/balancePatchAi.json',
 };
 

@@ -10,6 +10,10 @@ import { useMonsterSkills } from '../hooks/useMonsterSkills';
 import { getMonsterLivingData } from '../utils/monsterLivingData';
 import { monsterSlug } from '../router';
 
+const isLatestOriginal = (m) => m.source === 'patch_9.4.0' || m.source === 'swarfarm_auto';
+const isCosmicWorm = (m) => m.source === 'patch_9.3.6' || m.family === 'Cosmic Worm';
+const mIsNew = (m) => isCosmicWorm(m) || isLatestOriginal(m);
+
 /** Monster for a /monster/<slug> address (also accepts a plain name or catalog id). */
 function monsterFromSlug(slug) {
   if (!slug) return null;
@@ -36,7 +40,7 @@ function MonsterCard({ monster, onSelect }) {
   const family = monster.thaiFamily || monster.family || '';
   const role = monster.role || monster.roleTh || '';
   const skillsData = useMonsterSkills(monster);
-  const isNew = monster.source === 'patch_9.3.6' || monster.family === 'Cosmic Worm';
+  const isNew = mIsNew(monster);
   const arch = (monster.archetype || '').toLowerCase();
 
   // 3D Role tag styling
@@ -348,6 +352,7 @@ export default function MonsterCatalogView({ initialSearch = '', initialMonster 
   const [selectedRole, setSelectedRole] = useState('all');
   const [selectedEffect, setSelectedEffect] = useState('all');
   const [showNewOnly, setShowNewOnly] = useState(false);
+  const [showNewOriginalsOnly, setShowNewOriginalsOnly] = useState(false);
   const [selectedMonster, setSelectedMonster] = useState(initial);
   const [visibleCount, setVisibleCount] = useState(48);
   const inspectorOpenRef = useRef(false);
@@ -429,9 +434,12 @@ export default function MonsterCatalogView({ initialSearch = '', initialMonster 
     { id: 'Disrupter', name: '💫 ควบคุม/สตั๊น (CC & Disrupter)' },
   ];
 
+  const newOriginalsCount = useMemo(() => MONSTERS.filter(isLatestOriginal).length, []);
+
   const filteredMonsters = useMemo(() => {
     return MONSTERS.filter(m => {
-      if (showNewOnly && m.source !== 'patch_9.3.6' && m.family !== 'Cosmic Worm') return false;
+      if (showNewOnly && !isCosmicWorm(m)) return false;
+      if (showNewOriginalsOnly && !isLatestOriginal(m)) return false;
       if (selectedElement !== 'all' && m.element !== selectedElement) return false;
       if (selectedStars !== 'all' && m.stars?.toString() !== selectedStars) return false;
 
@@ -474,7 +482,7 @@ export default function MonsterCatalogView({ initialSearch = '', initialMonster 
       const q = searchQuery.toLowerCase().trim();
       const isNewQuery = ['ใหม่', 'มอนใหม่', 'ม่อนใหม่', 'new', 'มอนสเตอร์ใหม่', 'ตัวใหม่'].includes(q);
       if (isNewQuery) {
-        return m.source === 'patch_9.3.6' || m.family === 'Cosmic Worm';
+        return mIsNew(m);
       }
 
       const nameEn = (m.name || m.nameEn || '').toLowerCase();
@@ -495,7 +503,7 @@ export default function MonsterCatalogView({ initialSearch = '', initialMonster 
         source.includes(q)
       );
     });
-  }, [searchQuery, selectedElement, selectedStars, selectedRole, selectedEffect, showNewOnly]);
+  }, [searchQuery, selectedElement, selectedStars, selectedRole, selectedEffect, showNewOnly, showNewOriginalsOnly]);
 
   const displayedMonsters = useMemo(() => {
     return filteredMonsters.slice(0, visibleCount);
@@ -551,11 +559,12 @@ export default function MonsterCatalogView({ initialSearch = '', initialMonster 
 
         {/* Quick Filter: New Monsters Spotlight Chip */}
         <div className="flex flex-wrap items-center justify-between gap-2 pt-1">
-          <div className="flex items-center gap-2">
+          <div className="flex flex-wrap items-center gap-2">
             <button
               type="button"
               onClick={() => {
                 setShowNewOnly(!showNewOnly);
+                setShowNewOriginalsOnly(false);
                 setVisibleCount(48);
               }}
               className={`px-3 py-1.5 rounded-xl text-xs font-bold transition-all cursor-pointer flex items-center gap-1.5 ${
@@ -568,10 +577,29 @@ export default function MonsterCatalogView({ initialSearch = '', initialMonster 
               <span>✨ มอนสเตอร์ใหม่ล่าสุด (Cosmic Worm)</span>
               <span className="text-[10px] px-1.5 py-0.2 rounded-full bg-black/40 font-mono text-amber-200">5 ตัว</span>
             </button>
-            {showNewOnly && (
+            {newOriginalsCount > 0 && (
               <button
                 type="button"
-                onClick={() => setShowNewOnly(false)}
+                onClick={() => {
+                  setShowNewOriginalsOnly(!showNewOriginalsOnly);
+                  setShowNewOnly(false);
+                  setVisibleCount(48);
+                }}
+                className={`px-3 py-1.5 rounded-xl text-xs font-bold transition-all cursor-pointer flex items-center gap-1.5 ${
+                  showNewOriginalsOnly
+                    ? 'bg-gradient-to-r from-cyan-500 to-indigo-500 text-slate-950 shadow-lg shadow-cyan-500/25 ring-2 ring-cyan-400'
+                    : 'bg-cyan-500/10 hover:bg-cyan-500/20 text-cyan-300 border border-cyan-500/30'
+                }`}
+              >
+                <Sparkles className="w-3.5 h-3.5 text-cyan-400" />
+                <span>🆕 ตัวออริจินัลใหม่ (Kiel / Freuen / Ruhe / Robust / Irren)</span>
+                <span className="text-[10px] px-1.5 py-0.2 rounded-full bg-black/40 font-mono text-cyan-200">{newOriginalsCount} ตัว</span>
+              </button>
+            )}
+            {(showNewOnly || showNewOriginalsOnly) && (
+              <button
+                type="button"
+                onClick={() => { setShowNewOnly(false); setShowNewOriginalsOnly(false); }}
                 className="text-xs text-slate-400 hover:text-white px-2 py-1 underline cursor-pointer"
               >
                 ✕ แสดงมอนสเตอร์ทั้งหมด ({MONSTERS.length})

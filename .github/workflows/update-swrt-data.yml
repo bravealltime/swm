@@ -41,6 +41,9 @@ jobs:
       - name: Guardian player index, match shards, replay meta
         run: node scripts/fetch_swrt_players.cjs --pages=${{ github.event.inputs.pages || '30' }} --top=100
 
+      - name: Auto-discover & sync game patches, new monsters, portraits, and skills
+        run: node scripts/sync_game_updates.mjs --skip-ai
+
       - name: Master game data sync & skill shards rebuild
         run: |
           node scripts/sync_all_sw_data.mjs
@@ -76,9 +79,9 @@ jobs:
         run: |
           git config user.name "swm-data-bot"
           git config user.email "swm-data-bot@users.noreply.github.com"
-          git add src/data public/data
+          git add src/data public/data public/images/monsters
           if git diff --cached --quiet; then
             echo "No data changes"; exit 0
           fi
-          git commit -m "data: refresh SWRT datasets ($(date -u +%Y-%m-%d))"
+          git commit -m "data: refresh SWRT & game updates ($(date -u +%Y-%m-%d))"
           git push

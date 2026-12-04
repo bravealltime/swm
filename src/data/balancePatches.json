@@ -1,17 +1,17 @@
 [
   {
     "id": 1,
-    "date": "October 14, 2026",
-    "monstersCount": "5",
-    "skillCount": "15",
-    "daysSincePrevious": "16",
+    "date": "November 25, 2026",
+    "monstersCount": "54",
+    "skillCount": "73",
+    "daysSincePrevious": "58",
     "link": "https://swgt.io/controllers/balancePatch/specific?balancePatchID=94"
   },
   {
     "id": 2,
     "date": "September 28, 2026",
-    "monstersCount": "38",
-    "skillCount": "47",
+    "monstersCount": "77",
+    "skillCount": "94",
     "daysSincePrevious": "64",
     "link": "https://swgt.io/controllers/balancePatch/specific?balancePatchID=93"
   },

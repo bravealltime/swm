@@ -27,11 +27,13 @@ jobs:
         with:
           node-version: 22
 
-      - name: Tier list, meta stats, rank cutoffs
-        run: node scripts/extract_swrt_data.cjs
+      - name: Tier list, meta stats, rank cutoffs & balance patches
+        run: |
+          node scripts/extract_swrt_data.cjs
+          node scripts/sync_game_updates.mjs --patches-only --skip-images --skip-ai
 
       - name: Publish to live_data (only keys whose content changed)
         env:
           SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
           SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
-        run: node scripts/publish_live_data.mjs rta-tierlist rta-cutoffs rta-meta codes-seed
+        run: node scripts/publish_live_data.mjs rta-tierlist rta-cutoffs rta-meta patches patch-details codes-seed

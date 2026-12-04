@@ -1114,8 +1114,8 @@
     "imageUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0097_1_4_swgtC2NC.png"
   },
   {
-    "id": "m-36113",
-    "com2usId": "36113",
+    "id": "m-36713",
+    "com2usId": "36713",
     "name": "Auraris",
     "thaiName": "ออราลิส",
     "unawakenedName": "Cosmic Worm",
@@ -1127,8 +1127,8 @@
     "leaderSkill": "เพิ่มพลังชีวิต (HP) ของมอนสเตอร์ฝ่ายเรา 33% ในทุกคอนเทนต์",
     "role": "ตัวควบคุมต่อเนื่อง เพิ่มระยะเวลาดีบัฟ และใบ้ศัตรู (Debuff Extender/CC)",
     "suggestedRunes": "Violent/Will หรือ Despair/Will (SPD/HP%/HP% หรือ SPD/HP%/ACC)",
-    "avatarUrl": "/images/monsters/auraris.svg",
-    "imageUrl": "/images/monsters/auraris.svg",
+    "avatarUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0228_1_3.png",
+    "imageUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0228_1_3.png",
     "source": "patch_9.3.6"
   },
   {
@@ -3506,6 +3506,24 @@
     "imageUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0222_1_5.png"
   },
   {
+    "id": "m-36315",
+    "com2usId": "36315",
+    "name": "Dark Freuen",
+    "thaiName": "ฟรอยเอน (มืด)",
+    "unawakenedName": "Freuen",
+    "family": "Freuen",
+    "thaiFamily": "ฟรอยเอน (Frieren ออริจินัล)",
+    "element": "dark",
+    "stars": 5,
+    "archetype": "Attack",
+    "leaderSkill": "เพิ่ม อัตราคริติคอล (CRI Rate) ของมอนสเตอร์ฝ่ายเรา ในอารีน่า (Arena) ขึ้น 33%",
+    "role": "ตัวทำดาเมจ (Attack)",
+    "suggestedRunes": "Violent/Will หรือ Rage/Blade (ATK%/CRIT DMG/ATK%)",
+    "avatarUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0229_1_5.png",
+    "imageUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0229_1_5.png",
+    "source": "patch_9.4.0"
+  },
+  {
     "id": "m-35715",
     "com2usId": "35715",
     "name": "Dark Frieren",
@@ -3589,6 +3607,24 @@
     "suggestedRunes": "Violent/Will หรือ Rage/Blade (ATK%/CRIT DMG/ATK%)",
     "avatarUrl": "/images/monsters/unit_icon_0012_3_2.png",
     "imageUrl": "/images/monsters/unit_icon_0012_3_2.png"
+  },
+  {
+    "id": "m-36615",
+    "com2usId": "36615",
+    "name": "Dark Irren",
+    "thaiName": "อิร์เรน (มืด)",
+    "unawakenedName": "Irren",
+    "family": "Irren",
+    "thaiFamily": "อิร์เรน (Ubel ออริจินัล)",
+    "element": "dark",
+    "stars": 4,
+    "archetype": "Attack",
+    "leaderSkill": "",
+    "role": "ตัวทำดาเมจ (Attack)",
+    "suggestedRunes": "Violent/Will หรือ Rage/Blade (ATK%/CRIT DMG/ATK%)",
+    "avatarUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0232_1_5.png",
+    "imageUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0232_1_5.png",
+    "source": "patch_9.4.0"
   },
   {
     "id": "m-33615",
@@ -3742,6 +3778,42 @@
     "suggestedRunes": "Violent/Will หรือ Rage/Blade (ATK%/CRIT DMG/ATK%)",
     "avatarUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0163_1_5_swgtC2NC.png",
     "imageUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0163_1_5_swgtC2NC.png"
+  },
+  {
+    "id": "m-36515",
+    "com2usId": "36515",
+    "name": "Dark Robust",
+    "thaiName": "โรบัสต์ (มืด)",
+    "unawakenedName": "Robust",
+    "family": "Robust",
+    "thaiFamily": "โรบัสต์ (Stark ออริจินัล)",
+    "element": "dark",
+    "stars": 5,
+    "archetype": "HP",
+    "leaderSkill": "เพิ่ม ความเร็วโจมตี (SPD) ของมอนสเตอร์ฝ่ายเรา ในทุกคอนเทนต์การต่อสู้ ขึ้น 21%",
+    "role": "สายเลือด (HP)",
+    "suggestedRunes": "Violent/Will หรือ Despair/Revenge (SPD/HP%/HP%)",
+    "avatarUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0230_1_5.png",
+    "imageUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0230_1_5.png",
+    "source": "patch_9.4.0"
+  },
+  {
+    "id": "m-36415",
+    "com2usId": "36415",
+    "name": "Dark Ruhe",
+    "thaiName": "รูเฮอ (มืด)",
+    "unawakenedName": "Ruhe",
+    "family": "Ruhe",
+    "thaiFamily": "รูเฮอ (Fern ออริจินัล)",
+    "element": "dark",
+    "stars": 4,
+    "archetype": "Attack",
+    "leaderSkill": "เพิ่ม พลังป้องกัน (DEF) ของมอนสเตอร์ฝ่ายเรา ในสงครามกิลด์ & กิลด์ซีจ (Guild Content) ขึ้น 38%",
+    "role": "ตัวทำดาเมจ (Attack)",
+    "suggestedRunes": "Violent/Will หรือ Rage/Blade (ATK%/CRIT DMG/ATK%)",
+    "avatarUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0231_1_5.png",
+    "imageUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0231_1_5.png",
+    "source": "patch_9.4.0"
   },
   {
     "id": "m-13105",
@@ -5810,6 +5882,24 @@
     "imageUrl": "/images/monsters/unit_icon_0010_2_1.png"
   },
   {
+    "id": "m-36312",
+    "com2usId": "36312",
+    "name": "Fire Freuen",
+    "thaiName": "ฟรอยเอน (ไฟ)",
+    "unawakenedName": "Freuen",
+    "family": "Freuen",
+    "thaiFamily": "ฟรอยเอน (Frieren ออริจินัล)",
+    "element": "fire",
+    "stars": 5,
+    "archetype": "Attack",
+    "leaderSkill": "เพิ่ม พลังชีวิต (HP) ของมอนสเตอร์ฝ่ายเรา ในอารีน่า (Arena) ขึ้น 44%",
+    "role": "ตัวทำดาเมจ (Attack)",
+    "suggestedRunes": "Violent/Will หรือ Rage/Blade (ATK%/CRIT DMG/ATK%)",
+    "avatarUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0229_1_2.png",
+    "imageUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0229_1_2.png",
+    "source": "patch_9.4.0"
+  },
+  {
     "id": "m-35712",
     "com2usId": "35712",
     "name": "Fire Frieren",
@@ -5876,6 +5966,24 @@
     "suggestedRunes": "Violent/Will หรือ Rage/Blade (ATK%/CRIT DMG/ATK%)",
     "avatarUrl": "/images/monsters/unit_icon_0012_1_2.png",
     "imageUrl": "/images/monsters/unit_icon_0012_1_2.png"
+  },
+  {
+    "id": "m-36612",
+    "com2usId": "36612",
+    "name": "Fire Irren",
+    "thaiName": "อิร์เรน (ไฟ)",
+    "unawakenedName": "Irren",
+    "family": "Irren",
+    "thaiFamily": "อิร์เรน (Ubel ออริจินัล)",
+    "element": "fire",
+    "stars": 4,
+    "archetype": "Attack",
+    "leaderSkill": "",
+    "role": "ตัวทำดาเมจ (Attack)",
+    "suggestedRunes": "Violent/Will หรือ Rage/Blade (ATK%/CRIT DMG/ATK%)",
+    "avatarUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0232_1_2.png",
+    "imageUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0232_1_2.png",
+    "source": "patch_9.4.0"
   },
   {
     "id": "m-33612",
@@ -6063,6 +6171,42 @@
     "suggestedRunes": "Violent/Will หรือ Rage/Blade (ATK%/CRIT DMG/ATK%)",
     "avatarUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0163_1_2_swgtC2NC.png",
     "imageUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0163_1_2_swgtC2NC.png"
+  },
+  {
+    "id": "m-36512",
+    "com2usId": "36512",
+    "name": "Fire Robust",
+    "thaiName": "โรบัสต์ (ไฟ)",
+    "unawakenedName": "Robust",
+    "family": "Robust",
+    "thaiFamily": "โรบัสต์ (Stark ออริจินัล)",
+    "element": "fire",
+    "stars": 5,
+    "archetype": "HP",
+    "leaderSkill": "เพิ่ม พลังป้องกัน (DEF) ของมอนสเตอร์ฝ่ายเรา ในทุกคอนเทนต์การต่อสู้ ขึ้น 28%",
+    "role": "สายเลือด (HP)",
+    "suggestedRunes": "Violent/Will หรือ Despair/Revenge (SPD/HP%/HP%)",
+    "avatarUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0230_1_2.png",
+    "imageUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0230_1_2.png",
+    "source": "patch_9.4.0"
+  },
+  {
+    "id": "m-36412",
+    "com2usId": "36412",
+    "name": "Fire Ruhe",
+    "thaiName": "รูเฮอ (ไฟ)",
+    "unawakenedName": "Ruhe",
+    "family": "Ruhe",
+    "thaiFamily": "รูเฮอ (Fern ออริจินัล)",
+    "element": "fire",
+    "stars": 4,
+    "archetype": "Attack",
+    "leaderSkill": "เพิ่ม ความแม่นยำ (ACC) ของมอนสเตอร์ฝ่ายเรา ในสงครามกิลด์ & กิลด์ซีจ (Guild Content) ขึ้น 48%",
+    "role": "ตัวทำดาเมจ (Attack)",
+    "suggestedRunes": "Violent/Will หรือ Rage/Blade (ATK%/CRIT DMG/ATK%)",
+    "avatarUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0231_1_2.png",
+    "imageUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0231_1_2.png",
+    "source": "patch_9.4.0"
   },
   {
     "id": "m-13102",
@@ -9883,6 +10027,24 @@
     "imageUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0116_1_5_swgtC2NC.png"
   },
   {
+    "id": "m-36211",
+    "com2usId": "36211",
+    "name": "Kiel",
+    "thaiName": "คีล (น้ำ)",
+    "unawakenedName": "Kiel",
+    "family": "Kiel",
+    "thaiFamily": "คีล (Himmel ออริจินัล)",
+    "element": "water",
+    "stars": 5,
+    "archetype": "Attack",
+    "leaderSkill": "เพิ่ม พลังป้องกัน (DEF) ของมอนสเตอร์ฝ่ายเรา ในดันเจี้ยน (Dungeon) ขึ้น 44%",
+    "role": "ตัวทำดาเมจ (Attack)",
+    "suggestedRunes": "Violent/Will หรือ Rage/Blade (ATK%/CRIT DMG/ATK%)",
+    "avatarUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0233_1_1.png",
+    "imageUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0233_1_1.png",
+    "source": "patch_9.4.0"
+  },
+  {
     "id": "m-25215",
     "com2usId": "25215",
     "name": "Kiki",
@@ -10706,6 +10868,24 @@
     "imageUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0222_1_4.png"
   },
   {
+    "id": "m-36314",
+    "com2usId": "36314",
+    "name": "Light Freuen",
+    "thaiName": "ฟรอยเอน (แสง)",
+    "unawakenedName": "Freuen",
+    "family": "Freuen",
+    "thaiFamily": "ฟรอยเอน (Frieren ออริจินัล)",
+    "element": "light",
+    "stars": 5,
+    "archetype": "Attack",
+    "leaderSkill": "เพิ่ม ความแม่นยำ (ACC) ของมอนสเตอร์ฝ่ายเรา ในอารีน่า (Arena) ขึ้น 55%",
+    "role": "ตัวทำดาเมจ (Attack)",
+    "suggestedRunes": "Violent/Will หรือ Rage/Blade (ATK%/CRIT DMG/ATK%)",
+    "avatarUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0229_1_4.png",
+    "imageUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0229_1_4.png",
+    "source": "patch_9.4.0"
+  },
+  {
     "id": "m-35714",
     "com2usId": "35714",
     "name": "Light Frieren",
@@ -10738,6 +10918,24 @@
     "suggestedRunes": "Violent/Will หรือ Rage/Blade (ATK%/CRIT DMG/ATK%)",
     "avatarUrl": "/images/monsters/unit_icon_0044_2_1.png",
     "imageUrl": "/images/monsters/unit_icon_0044_2_1.png"
+  },
+  {
+    "id": "m-36614",
+    "com2usId": "36614",
+    "name": "Light Irren",
+    "thaiName": "อิร์เรน (แสง)",
+    "unawakenedName": "Irren",
+    "family": "Irren",
+    "thaiFamily": "อิร์เรน (Ubel ออริจินัล)",
+    "element": "light",
+    "stars": 4,
+    "archetype": "Attack",
+    "leaderSkill": "",
+    "role": "ตัวทำดาเมจ (Attack)",
+    "suggestedRunes": "Violent/Will หรือ Rage/Blade (ATK%/CRIT DMG/ATK%)",
+    "avatarUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0232_1_4.png",
+    "imageUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0232_1_4.png",
+    "source": "patch_9.4.0"
   },
   {
     "id": "m-33614",
@@ -10840,6 +11038,42 @@
     "suggestedRunes": "Violent/Will หรือ Rage/Blade (ATK%/CRIT DMG/ATK%)",
     "avatarUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0163_1_4_swgtC2NC.png",
     "imageUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0163_1_4_swgtC2NC.png"
+  },
+  {
+    "id": "m-36514",
+    "com2usId": "36514",
+    "name": "Light Robust",
+    "thaiName": "โรบัสต์ (แสง)",
+    "unawakenedName": "Robust",
+    "family": "Robust",
+    "thaiFamily": "โรบัสต์ (Stark ออริจินัล)",
+    "element": "light",
+    "stars": 4,
+    "archetype": "HP",
+    "leaderSkill": "เพิ่ม ความแม่นยำ (ACC) ของมอนสเตอร์ฝ่ายเรา ในทุกคอนเทนต์การต่อสู้ ขึ้น 35%",
+    "role": "สายเลือด (HP)",
+    "suggestedRunes": "Violent/Will หรือ Despair/Revenge (SPD/HP%/HP%)",
+    "avatarUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0230_1_4.png",
+    "imageUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0230_1_4.png",
+    "source": "patch_9.4.0"
+  },
+  {
+    "id": "m-36414",
+    "com2usId": "36414",
+    "name": "Light Ruhe",
+    "thaiName": "รูเฮอ (แสง)",
+    "unawakenedName": "Ruhe",
+    "family": "Ruhe",
+    "thaiFamily": "รูเฮอ (Fern ออริจินัล)",
+    "element": "light",
+    "stars": 5,
+    "archetype": "Attack",
+    "leaderSkill": "เพิ่ม ความต้านทาน (RES) ของมอนสเตอร์ฝ่ายเรา ในสงครามกิลด์ & กิลด์ซีจ (Guild Content) ขึ้น 48%",
+    "role": "ตัวทำดาเมจ (Attack)",
+    "suggestedRunes": "Violent/Will หรือ Rage/Blade (ATK%/CRIT DMG/ATK%)",
+    "avatarUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0231_1_4.png",
+    "imageUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0231_1_4.png",
+    "source": "patch_9.4.0"
   },
   {
     "id": "m-33914",
@@ -11473,8 +11707,8 @@
     "imageUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0153_1_1_swgtC2NC.png"
   },
   {
-    "id": "m-36114",
-    "com2usId": "36114",
+    "id": "m-36714",
+    "com2usId": "36714",
     "name": "Luminaris",
     "thaiName": "ลูมินาริส",
     "unawakenedName": "Cosmic Worm",
@@ -11486,8 +11720,8 @@
     "leaderSkill": "เพิ่มพลังโจมตี (ATK) ของมอนสเตอร์ฝ่ายเรา 33% ในทุกคอนเทนต์",
     "role": "ตัวเคลียร์หมู่ทะลุต้านตาย รีเซ็ตคูลดาวน์เมื่อฆ่าศัตรู (AOE Cleave Nuker)",
     "suggestedRunes": "Rage/Blade หรือ Fatal/Will (ATK%/CRIT DMG/ATK%)",
-    "avatarUrl": "/images/monsters/luminaris.svg",
-    "imageUrl": "/images/monsters/luminaris.svg",
+    "avatarUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0228_1_4.png",
+    "imageUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0228_1_4.png",
     "source": "patch_9.3.6"
   },
   {
@@ -12029,8 +12263,8 @@
     "imageUrl": "/images/monsters/unit_icon_0033_3_1.png"
   },
   {
-    "id": "m-36111",
-    "com2usId": "36111",
+    "id": "m-36711",
+    "com2usId": "36711",
     "name": "Maris",
     "thaiName": "มาริส",
     "unawakenedName": "Cosmic Worm",
@@ -12042,8 +12276,8 @@
     "leaderSkill": "เพิ่มความต้านทาน (RES) ของมอนสเตอร์ฝ่ายเรา 44% ในทุกคอนเทนต์",
     "role": "ตัวลบบัฟหมู่ ขโมยบัฟ และแจกบัฟเพื่อน (Stripper/Buffer Support)",
     "suggestedRunes": "Swift/Will หรือ Violent/Will (SPD/HP%/HP%)",
-    "avatarUrl": "/images/monsters/maris.svg",
-    "imageUrl": "/images/monsters/maris.svg",
+    "avatarUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0228_1_1.png",
+    "imageUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0228_1_1.png",
     "source": "patch_9.3.6"
   },
   {
@@ -13503,8 +13737,8 @@
     "imageUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0153_1_3_swgtC2NC.png"
   },
   {
-    "id": "m-36115",
-    "com2usId": "36115",
+    "id": "m-36715",
+    "com2usId": "36715",
     "name": "Noctaris",
     "thaiName": "น็อคทาริส",
     "unawakenedName": "Cosmic Worm",
@@ -13516,8 +13750,8 @@
     "leaderSkill": "เพิ่มอัตราคริติคอล (CRIT Rate) ของมอนสเตอร์ฝ่ายเรา 24% ในทุกคอนเทนต์",
     "role": "ตัวล็อกสตัน แปะสัญลักษณ์ และห้ามล้างดีบัฟ (Lockdown Bruiser/Disrupter)",
     "suggestedRunes": "Violent/Will หรือ Despair/Revenge (SPD/HP%/HP% หรือ HP%/CRIT DMG/HP%)",
-    "avatarUrl": "/images/monsters/noctaris.svg",
-    "imageUrl": "/images/monsters/noctaris.svg",
+    "avatarUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0228_1_5.png",
+    "imageUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0228_1_5.png",
     "source": "patch_9.3.6"
   },
   {
@@ -18429,8 +18663,8 @@
     "imageUrl": "/images/monsters/unit_icon_0043_4_2.png"
   },
   {
-    "id": "m-36112",
-    "com2usId": "36112",
+    "id": "m-36712",
+    "com2usId": "36712",
     "name": "Volcaris",
     "thaiName": "โวลคาริส",
     "unawakenedName": "Cosmic Worm",
@@ -18442,8 +18676,8 @@
     "leaderSkill": "เพิ่มพลังป้องกัน (DEF) ของมอนสเตอร์ฝ่ายเรา 33% ในทุกคอนเทนต์",
     "role": "ตัวแทงก์สายควบคุม/เพิ่มเลือดสูงสุด (HP Bruiser/Crowd Control)",
     "suggestedRunes": "Violent/Will หรือ Despair/Nemesis (HP%/HP%/HP% หรือ SPD/HP%/HP%)",
-    "avatarUrl": "/images/monsters/volcaris.svg",
-    "imageUrl": "/images/monsters/volcaris.svg",
+    "avatarUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0228_1_2.png",
+    "imageUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0228_1_2.png",
     "source": "patch_9.3.6"
   },
   {
@@ -18634,6 +18868,24 @@
     "imageUrl": "/images/monsters/unit_icon_0010_1_1.png"
   },
   {
+    "id": "m-36311",
+    "com2usId": "36311",
+    "name": "Water Freuen",
+    "thaiName": "ฟรอยเอน (น้ำ)",
+    "unawakenedName": "Freuen",
+    "family": "Freuen",
+    "thaiFamily": "ฟรอยเอน (Frieren ออริจินัล)",
+    "element": "water",
+    "stars": 5,
+    "archetype": "Attack",
+    "leaderSkill": "เพิ่ม พลังโจมตี (ATK) ของมอนสเตอร์ฝ่ายเรา ในอารีน่า (Arena) ขึ้น 44%",
+    "role": "ตัวทำดาเมจ (Attack)",
+    "suggestedRunes": "Violent/Will หรือ Rage/Blade (ATK%/CRIT DMG/ATK%)",
+    "avatarUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0229_1_1.png",
+    "imageUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0229_1_1.png",
+    "source": "patch_9.4.0"
+  },
+  {
     "id": "m-35711",
     "com2usId": "35711",
     "name": "Water Frieren",
@@ -18717,6 +18969,24 @@
     "suggestedRunes": "Violent/Will หรือ Rage/Blade (ATK%/CRIT DMG/ATK%)",
     "avatarUrl": "/images/monsters/unit_icon_0012_0_2.png",
     "imageUrl": "/images/monsters/unit_icon_0012_0_2.png"
+  },
+  {
+    "id": "m-36611",
+    "com2usId": "36611",
+    "name": "Water Irren",
+    "thaiName": "อิร์เรน (น้ำ)",
+    "unawakenedName": "Irren",
+    "family": "Irren",
+    "thaiFamily": "อิร์เรน (Ubel ออริจินัล)",
+    "element": "water",
+    "stars": 4,
+    "archetype": "Attack",
+    "leaderSkill": "",
+    "role": "ตัวทำดาเมจ (Attack)",
+    "suggestedRunes": "Violent/Will หรือ Rage/Blade (ATK%/CRIT DMG/ATK%)",
+    "avatarUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0232_1_1.png",
+    "imageUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0232_1_1.png",
+    "source": "patch_9.4.0"
   },
   {
     "id": "m-33611",
@@ -18904,6 +19174,42 @@
     "suggestedRunes": "Violent/Will หรือ Rage/Blade (ATK%/CRIT DMG/ATK%)",
     "avatarUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0163_1_1_swgtC2NC.png",
     "imageUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0163_1_1_swgtC2NC.png"
+  },
+  {
+    "id": "m-36511",
+    "com2usId": "36511",
+    "name": "Water Robust",
+    "thaiName": "โรบัสต์ (น้ำ)",
+    "unawakenedName": "Robust",
+    "family": "Robust",
+    "thaiFamily": "โรบัสต์ (Stark ออริจินัล)",
+    "element": "water",
+    "stars": 4,
+    "archetype": "HP",
+    "leaderSkill": "เพิ่ม อัตราคริติคอล (CRI Rate) ของมอนสเตอร์ฝ่ายเรา ในทุกคอนเทนต์การต่อสู้ ขึ้น 21%",
+    "role": "สายเลือด (HP)",
+    "suggestedRunes": "Violent/Will หรือ Despair/Revenge (SPD/HP%/HP%)",
+    "avatarUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0230_1_1.png",
+    "imageUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0230_1_1.png",
+    "source": "patch_9.4.0"
+  },
+  {
+    "id": "m-36411",
+    "com2usId": "36411",
+    "name": "Water Ruhe",
+    "thaiName": "รูเฮอ (น้ำ)",
+    "unawakenedName": "Ruhe",
+    "family": "Ruhe",
+    "thaiFamily": "รูเฮอ (Fern ออริจินัล)",
+    "element": "water",
+    "stars": 5,
+    "archetype": "Attack",
+    "leaderSkill": "เพิ่ม พลังโจมตี (ATK) ของมอนสเตอร์ฝ่ายเรา ในสงครามกิลด์ & กิลด์ซีจ (Guild Content) ขึ้น 38%",
+    "role": "ตัวทำดาเมจ (Attack)",
+    "suggestedRunes": "Violent/Will หรือ Rage/Blade (ATK%/CRIT DMG/ATK%)",
+    "avatarUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0231_1_1.png",
+    "imageUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0231_1_1.png",
+    "source": "patch_9.4.0"
   },
   {
     "id": "m-13101",
@@ -19348,6 +19654,24 @@
     "imageUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0010_3_1.png"
   },
   {
+    "id": "m-36313",
+    "com2usId": "36313",
+    "name": "Wind Freuen",
+    "thaiName": "ฟรอยเอน (ลม)",
+    "unawakenedName": "Freuen",
+    "family": "Freuen",
+    "thaiFamily": "ฟรอยเอน (Frieren ออริจินัล)",
+    "element": "wind",
+    "stars": 5,
+    "archetype": "Attack",
+    "leaderSkill": "เพิ่ม ความต้านทาน (RES) ของมอนสเตอร์ฝ่ายเรา ในอารีน่า (Arena) ขึ้น 55%",
+    "role": "ตัวทำดาเมจ (Attack)",
+    "suggestedRunes": "Violent/Will หรือ Rage/Blade (ATK%/CRIT DMG/ATK%)",
+    "avatarUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0229_1_3.png",
+    "imageUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0229_1_3.png",
+    "source": "patch_9.4.0"
+  },
+  {
     "id": "m-35713",
     "com2usId": "35713",
     "name": "Wind Frieren",
@@ -19414,6 +19738,24 @@
     "suggestedRunes": "Violent/Will หรือ Rage/Blade (ATK%/CRIT DMG/ATK%)",
     "avatarUrl": "/images/monsters/unit_icon_0012_2_2.png",
     "imageUrl": "/images/monsters/unit_icon_0012_2_2.png"
+  },
+  {
+    "id": "m-36613",
+    "com2usId": "36613",
+    "name": "Wind Irren",
+    "thaiName": "อิร์เรน (ลม)",
+    "unawakenedName": "Irren",
+    "family": "Irren",
+    "thaiFamily": "อิร์เรน (Ubel ออริจินัล)",
+    "element": "wind",
+    "stars": 4,
+    "archetype": "Attack",
+    "leaderSkill": "",
+    "role": "ตัวทำดาเมจ (Attack)",
+    "suggestedRunes": "Violent/Will หรือ Rage/Blade (ATK%/CRIT DMG/ATK%)",
+    "avatarUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0232_1_3.png",
+    "imageUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0232_1_3.png",
+    "source": "patch_9.4.0"
   },
   {
     "id": "m-33613",
@@ -19601,6 +19943,42 @@
     "suggestedRunes": "Violent/Will หรือ Rage/Blade (ATK%/CRIT DMG/ATK%)",
     "avatarUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0163_1_3_swgtC2NC.png",
     "imageUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0163_1_3_swgtC2NC.png"
+  },
+  {
+    "id": "m-36513",
+    "com2usId": "36513",
+    "name": "Wind Robust",
+    "thaiName": "โรบัสต์ (ลม)",
+    "unawakenedName": "Robust",
+    "family": "Robust",
+    "thaiFamily": "โรบัสต์ (Stark ออริจินัล)",
+    "element": "wind",
+    "stars": 5,
+    "archetype": "HP",
+    "leaderSkill": "เพิ่ม พลังชีวิต (HP) ของมอนสเตอร์ฝ่ายเรา ในทุกคอนเทนต์การต่อสู้ ขึ้น 28%",
+    "role": "สายเลือด (HP)",
+    "suggestedRunes": "Violent/Will หรือ Despair/Revenge (SPD/HP%/HP%)",
+    "avatarUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0230_1_3.png",
+    "imageUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0230_1_3.png",
+    "source": "patch_9.4.0"
+  },
+  {
+    "id": "m-36413",
+    "com2usId": "36413",
+    "name": "Wind Ruhe",
+    "thaiName": "รูเฮอ (ลม)",
+    "unawakenedName": "Ruhe",
+    "family": "Ruhe",
+    "thaiFamily": "รูเฮอ (Fern ออริจินัล)",
+    "element": "wind",
+    "stars": 5,
+    "archetype": "Attack",
+    "leaderSkill": "เพิ่ม พลังชีวิต (HP) ของมอนสเตอร์ฝ่ายเรา ในสงครามกิลด์ & กิลด์ซีจ (Guild Content) ขึ้น 38%",
+    "role": "ตัวทำดาเมจ (Attack)",
+    "suggestedRunes": "Violent/Will หรือ Rage/Blade (ATK%/CRIT DMG/ATK%)",
+    "avatarUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0231_1_3.png",
+    "imageUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0231_1_3.png",
+    "source": "patch_9.4.0"
   },
   {
     "id": "m-13103",

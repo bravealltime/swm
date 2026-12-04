@@ -1,7 +1,8 @@
 import React, { useState, useMemo, useCallback } from 'react';
-import patchesArchive from '../data/balancePatches.json';
-import patchDetailsData from '../data/balancePatchDetails.json';
-import patchAi from '../data/balancePatchAi.json';
+import patchesArchiveFallback from '../data/balancePatches.json';
+import patchDetailsFallback from '../data/balancePatchDetails.json';
+import patchAiFallback from '../data/balancePatchAi.json';
+import { useLiveData } from '../hooks/useLiveData';
 import { MONSTERS } from '../data/monsters';
 import { parsePatchCard, getChangeTypeThai } from '../utils/patchTranslator';
 import { exportBalancePatchInfographic } from '../utils/cardExporter';
@@ -23,14 +24,23 @@ const IMPACT_CONFIG = {
 };
 
 export default function BalancePatchesView({ onNavigate }) {
+  const { data: patchesArchiveRaw } = useLiveData('patches', patchesArchiveFallback);
+  const { data: patchDetailsRaw } = useLiveData('patch-details', patchDetailsFallback);
+  const { data: patchAiRaw } = useLiveData('patches-ai', patchAiFallback);
+
+  const patchesArchive = Array.isArray(patchesArchiveRaw) ? patchesArchiveRaw : patchesArchiveFallback;
+  const patchDetailsData = patchDetailsRaw && typeof patchDetailsRaw === 'object' ? patchDetailsRaw : patchDetailsFallback;
+  const patchAi = patchAiRaw && typeof patchAiRaw === 'object' ? patchAiRaw : patchAiFallback;
+
   const [activeTab, setActiveTab] = useState('inspector'); // 'inspector' | 'archive'
   // Available detailed patches
-  const availablePatchIds = useMemo(() => Object.keys(patchDetailsData).sort((a, b) => Number(b) - Number(a)), []);
+  const availablePatchIds = useMemo(() => Object.keys(patchDetailsData).sort((a, b) => Number(b) - Number(a)), [patchDetailsData]);
   const [selectedPatchId, setSelectedPatchId] = useState(() => {
-    const sorted = Object.keys(patchDetailsData).sort((a, b) => Number(b) - Number(a));
-    return sorted[0] || '93';
+    const sorted = Object.keys(patchDetailsFallback).sort((a, b) => Number(b) - Number(a));
+    return sorted[0] || '94';
   });
   const [searchTerm, setSearchTerm] = useState('');
+  const [searchAllPatches, setSearchAllPatches] = useState(false);
   const [selectedImpact, setSelectedImpact] = useState('all'); // 'all' | 'buff' | 'nerf' | 'adjustment'
   const [selectedElement, setSelectedElement] = useState('all');
   const [selectedSlot, setSelectedSlot] = useState('all');
@@ -40,20 +50,23 @@ export default function BalancePatchesView({ onNavigate }) {
   // Archive search
   const [archiveSearch, setArchiveSearch] = useState('');
 
-  // Current patch adjustments
+  // Current patch adjustments (or all patches when cross-patch search is enabled)
   const currentPatchAdjustments = useMemo(() => {
+    if (searchAllPatches && searchTerm.trim()) {
+      return availablePatchIds.flatMap((pid) => patchDetailsData[pid] || []);
+    }
     return patchDetailsData[selectedPatchId] || [];
-  }, [selectedPatchId]);
+  }, [patchDetailsData, selectedPatchId, searchAllPatches, searchTerm, availablePatchIds]);
 
   // Patch metadata
   const currentPatchMeta = useMemo(() => {
     return patchesArchive.find(p => p.link && p.link.includes(`balancePatchID=${selectedPatchId}`)) || {
-      date: 'July 26, 2026',
+      date: 'November 25, 2026',
       monstersCount: currentPatchAdjustments.length,
       skillCount: currentPatchAdjustments.length,
       daysSincePrevious: '58'
     };
-  }, [selectedPatchId, currentPatchAdjustments]);
+  }, [patchesArchive, selectedPatchId, currentPatchAdjustments]);
 
   // Stats calculation for active patch
   const patchStats = useMemo(() => {
@@ -104,9 +117,9 @@ export default function BalancePatchesView({ onNavigate }) {
   const filteredArchive = useMemo(() => {
     return patchesArchive.filter(p =>
       p.date.toLowerCase().includes(archiveSearch.toLowerCase()) ||
-      p.monstersCount.includes(archiveSearch)
+      String(p.monstersCount || '').includes(archiveSearch)
     );
-  }, [archiveSearch]);
+  }, [patchesArchive, archiveSearch]);
 
   // Resolve monster avatar, element, and metadata for winner/loser cards
   const resolveMonsterCardData = useCallback((rawName, adjustments = [], aiData = {}) => {
@@ -290,7 +303,7 @@ export default function BalancePatchesView({ onNavigate }) {
             บันทึกการปรับสมดุลมอนสเตอร์ (Balance Patches)
           </h1>
           <p className="text-xs sm:text-sm text-slate-400 mt-1 max-w-3xl">
-            เจาะลึกการปรับปรุงทักษะมอนสเตอร์ของ Summoners War แบบเรียลไทม์ พร้อมการวิเคราะห์บัฟ (Buff), เนิร์ฟ (Nerf), ตัวเลขก่อน-หลังปรับ และประวัติย้อนหลังครบ 92 แพตช์
+            เจาะลึกการปรับปรุงทักษะมอนสเตอร์ของ Summoners War แบบเรียลไทม์ พร้อมการวิเคราะห์บัฟ (Buff), เนิร์ฟ (Nerf), ตัวเลขก่อน-หลังปรับ และประวัติย้อนหลังครบ {patchesArchive.length} แพตช์
           </p>
         </div>
 
@@ -316,7 +329,7 @@ export default function BalancePatchesView({ onNavigate }) {
             }`}
           >
             <span>📜</span>
-            <span>ประวัติย้อนหลัง 92 แพตช์</span>
+            <span>ประวัติย้อนหลัง {patchesArchive.length} แพตช์</span>
           </button>
         </div>
       </div>
@@ -580,7 +593,7 @@ export default function BalancePatchesView({ onNavigate }) {
                     <span className="text-[11px] opacity-75">
                       {patchItem ? `(${patchItem.date.split(',')[0]})` : ''}
                     </span>
-                    {pid === '92' && (
+                    {pid === availablePatchIds[0] && (
                       <span className="w-2 h-2 rounded-full bg-emerald-400"></span>
                     )}
                   </button>
@@ -646,24 +659,38 @@ export default function BalancePatchesView({ onNavigate }) {
           {/* Filter & Search Bar */}
           <div id="patch-adjustments-section" className="bg-[#111927] border border-[#1e2a3c] p-4 rounded-xl space-y-3">
             <div className="flex flex-col md:flex-row md:items-center justify-between gap-3">
-              {/* Search input */}
-              <div className="relative flex-1">
-                <input
-                  type="text"
-                  placeholder="ค้นหาชื่อมอนสเตอร์ หรือชื่อสกิล เช่น Tetsuya, Qilin, Snipe, Passive..."
-                  value={searchTerm}
-                  onChange={(e) => setSearchTerm(e.target.value)}
-                  className="w-full bg-[#162232] border border-[#233348] rounded-lg pl-9 pr-4 py-2 text-xs sm:text-sm text-white placeholder-slate-500 focus:outline-none focus:border-indigo-500"
-                />
-                <span className="absolute left-3 top-2.5 text-slate-400 text-xs">🔍</span>
-                {searchTerm && (
-                  <button
-                    onClick={() => setSearchTerm('')}
-                    className="absolute right-3 top-2 text-slate-400 hover:text-white text-xs"
-                  >
-                    ✕
-                  </button>
-                )}
+              {/* Search input + all-patches toggle */}
+              <div className="flex flex-1 gap-2">
+                <div className="relative flex-1">
+                  <input
+                    type="text"
+                    placeholder={searchAllPatches ? 'ค้นหาข้ามทุกแพตช์ เช่น Laika, Oliver, Velaska, Robust...' : 'ค้นหาชื่อมอนสเตอร์ หรือชื่อสกิล เช่น Shi Hou, Robust, Passive...'}
+                    value={searchTerm}
+                    onChange={(e) => setSearchTerm(e.target.value)}
+                    className="w-full bg-[#162232] border border-[#233348] rounded-lg pl-9 pr-8 py-2 text-xs sm:text-sm text-white placeholder-slate-500 focus:outline-none focus:border-indigo-500"
+                  />
+                  <span className="absolute left-3 top-2.5 text-slate-400 text-xs">🔍</span>
+                  {searchTerm && (
+                    <button
+                      onClick={() => setSearchTerm('')}
+                      className="absolute right-3 top-2 text-slate-400 hover:text-white text-xs"
+                    >
+                      ✕
+                    </button>
+                  )}
+                </div>
+                <button
+                  type="button"
+                  onClick={() => setSearchAllPatches((v) => !v)}
+                  className={`px-3 py-2 rounded-lg text-xs font-semibold border whitespace-nowrap transition-all cursor-pointer ${
+                    searchAllPatches
+                      ? 'bg-amber-500/20 text-amber-300 border-amber-500/50'
+                      : 'bg-[#162232] text-slate-400 border-[#233348] hover:text-white'
+                  }`}
+                  title="เปิดเพื่อค้นหามอนสเตอร์/สกิลข้ามทุกแพตช์ที่มีรายละเอียดพร้อมกัน"
+                >
+                  {searchAllPatches ? '🔎 ค้นหาทุกแพตช์' : 'เฉพาะแพตช์นี้'}
+                </button>
               </div>
 
               {/* Impact filter tabs */}
@@ -987,10 +1014,10 @@ export default function BalancePatchesView({ onNavigate }) {
                           {card.officialText || card.preview}
                         </div>
                       )}
-                      {patchAi.patches?.[selectedPatchId]?.perMonster?.[card.monsterName] && (
+                      {patchAi.patches?.[String(card.patchId)]?.perMonster?.[card.monsterName] && (
                         <div className="mt-2 text-xs text-amber-100/90 flex items-start gap-1.5">
                           <Sparkles className="w-3.5 h-3.5 text-amber-300 shrink-0 mt-0.5" />
-                          <span>{patchAi.patches[selectedPatchId].perMonster[card.monsterName]}</span>
+                          <span>{patchAi.patches[String(card.patchId)].perMonster[card.monsterName]}</span>
                         </div>
                       )}
                     </div>
@@ -1017,11 +1044,11 @@ export default function BalancePatchesView({ onNavigate }) {
           )}
         </>
       ) : (
-        /* Archive View: All 92 Patches */
+        /* Archive View: All Patches */
         <div className="space-y-4">
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 bg-[#111927] border border-[#1e2a3c] p-4 rounded-xl">
             <div>
-              <h2 className="text-base font-bold text-white">ตารางประวัติแพตช์ปรับสมดุลทั้งหมด (92 แพตช์)</h2>
+              <h2 className="text-base font-bold text-white">ตารางประวัติแพตช์ปรับสมดุลทั้งหมด ({patchesArchive.length} แพตช์)</h2>
               <p className="text-xs text-slate-400 mt-0.5">
                 คลิกดูรายละเอียดเพื่อเปิดการวิเคราะห์ของแพตช์นั้น หรือเปิดดูประกาศอย่างเป็นทางการจาก Com2uS
               </p>
@@ -1052,7 +1079,7 @@ export default function BalancePatchesView({ onNavigate }) {
                 </thead>
                 <tbody className="divide-y divide-[#182333] text-slate-300">
                   {filteredArchive.map((item, idx) => {
-                    const patchNum = patchesArchive.length - idx;
+                    const patchNum = Number(item.link?.match(/balancePatchID=(\d+)/)?.[1]) || (patchesArchive.length - idx);
                     const hasDetail = patchDetailsData[String(patchNum)];
 
                     return (
