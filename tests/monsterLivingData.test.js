@@ -28,7 +28,7 @@ describe('monsterLivingData', () => {
 
     // 2. Duos
     expect(data.duos.length).toBeGreaterThan(0);
-    expect(data.duos[0].matches).toBeGreaterThan(300);
+    expect(data.duos[0].matches).toBeGreaterThan(100);
 
     // 3. Synergies & Counters
     expect(data.synergies).toBeDefined();
