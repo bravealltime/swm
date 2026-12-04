@@ -1370,7 +1370,17 @@
           "thaiName": "Son Zhang Lao",
           "element": "dark",
           "stars": 5,
-          "avatarUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0025_4_4.png",
+          "avatarUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0029_4_3.png",
+          "isBanned": true,
+          "isLeader": false
+        },
+        {
+          "monsterId": 19712,
+          "name": "Okeanos",
+          "thaiName": "Okeanos",
+          "element": "fire",
+          "stars": 5,
+          "avatarUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0035_1_3.png",
           "isBanned": false,
           "isLeader": false
         },
@@ -1626,7 +1636,7 @@
           "thaiName": "Laima",
           "element": "light",
           "stars": 5,
-          "avatarUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0022_3_1.png",
+          "avatarUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0025_4_0.png",
           "isBanned": false,
           "isLeader": false
         },
@@ -1831,7 +1841,125 @@
           "thaiName": "วูซ่า (ผู้เฒ่าน้ำ)",
           "element": "water",
           "stars": 5,
-          "avatarUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0031_0_1.png",
+          "avatarUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0185_1_1.png",
+          "isBanned": false,
+          "isLeader": false
+        },
+        {
+          "monsterId": 26113,
+          "name": "Sonia",
+          "thaiName": "Sonia",
+          "element": "wind",
+          "stars": 5,
+          "avatarUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0087_1_3.png",
+          "isBanned": true,
+          "isLeader": false
+        },
+        {
+          "monsterId": 30512,
+          "name": "Megumi Fushiguro",
+          "thaiName": "Megumi Fushiguro",
+          "element": "fire",
+          "stars": 5,
+          "avatarUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0157_1_2.png",
+          "isBanned": false,
+          "isLeader": true
+        }
+      ]
+    },
+    "player2": {
+      "playerId": 8365978,
+      "name": "Colt_45",
+      "country": "CN",
+      "rank": 2021,
+      "score": 1313,
+      "leaderId": 25713,
+      "bannedId": 30713,
+      "monsters": [
+        {
+          "monsterId": 30713,
+          "name": "Ereshion",
+          "thaiName": "Ereshion",
+          "element": "wind",
+          "stars": 5,
+          "avatarUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0161_1_3.png",
+          "isBanned": true,
+          "isLeader": false
+        },
+        {
+          "monsterId": 27214,
+          "name": "Kovarci",
+          "thaiName": "Kovarci",
+          "element": "light",
+          "stars": 5,
+          "avatarUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0106_1_4.png",
+          "isBanned": false,
+          "isLeader": false
+        },
+        {
+          "monsterId": 19712,
+          "name": "Okeanos",
+          "thaiName": "Okeanos",
+          "element": "fire",
+          "stars": 5,
+          "avatarUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0035_1_3.png",
+          "isBanned": false,
+          "isLeader": false
+        },
+        {
+          "monsterId": 25713,
+          "name": "Dominic",
+          "thaiName": "โดมินิค",
+          "element": "wind",
+          "stars": 5,
+          "avatarUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0080_1_3.png",
+          "isBanned": false,
+          "isLeader": true
+        },
+        {
+          "monsterId": 33112,
+          "name": "Jin Kazama",
+          "thaiName": "Jin Kazama",
+          "element": "fire",
+          "stars": 5,
+          "avatarUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0187_1_2.png",
+          "isBanned": false,
+          "isLeader": false
+        }
+      ]
+    }
+  },
+  {
+    "id": 252236110,
+    "date": "2026-12-04 03:55:47",
+    "firstPickPlayerId": 29656275,
+    "winner": 2,
+    "player1": {
+      "playerId": 29656275,
+      "name": "盖世꧁鬼才꧂",
+      "country": "CN",
+      "rank": 1847,
+      "score": 1319,
+      "leaderId": 29111,
+      "bannedId": 25015,
+      "monsters": [
+        {
+          "monsterId": 29111,
+          "name": "Ramael and Judiah",
+          "thaiName": "Ramael and Judiah",
+          "element": "water",
+          "stars": 5,
+          "avatarUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0136_1_1.png",
+          "isBanned": false,
+          "isLeader": true
+        },
+        {
+          "monsterId": 21113,
+          "name": "Ganymede",
+          "thaiName": "Ganymede",
+          "element": "wind",
+          "stars": 5,
+          "avatarUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0040_2_3.png",
           "isBanned": false,
           "isLeader": false
         },
@@ -1852,6 +1980,16 @@
           "element": "water",
           "stars": 5,
           "avatarUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0025_0_0.png",
+          "isBanned": false,
+          "isLeader": false
+        },
+        {
+          "monsterId": 20513,
+          "name": "Hathor",
+          "thaiName": "Hathor",
+          "element": "wind",
+          "stars": 5,
+          "avatarUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0039_2_2.png",
           "isBanned": false,
           "isLeader": false
         }
@@ -2031,6 +2169,262 @@
           "element": "dark",
           "stars": 5,
           "avatarUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0039_4_2.png",
+          "isBanned": true,
+          "isLeader": false
+        }
+      ]
+    },
+    "player2": {
+      "playerId": 6429752,
+      "name": "노련한궁댕이",
+      "country": "KR",
+      "rank": 1108,
+      "score": 1360,
+      "leaderId": 35913,
+      "bannedId": 21512,
+      "monsters": [
+        {
+          "monsterId": 23711,
+          "name": "Haegang",
+          "thaiName": "Haegang",
+          "element": "water",
+          "stars": 5,
+          "avatarUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0056_1_1.png",
+          "isBanned": false,
+          "isLeader": false
+        },
+        {
+          "monsterId": 35913,
+          "name": "Wind Stark",
+          "thaiName": "Wind Stark",
+          "element": "wind",
+          "stars": 5,
+          "avatarUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0221_1_3.png",
+          "isBanned": false,
+          "isLeader": true
+        },
+        {
+          "monsterId": 33313,
+          "name": "Paul Phoenix",
+          "thaiName": "Paul Phoenix",
+          "element": "wind",
+          "stars": 5,
+          "avatarUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0186_1_3.png",
+          "isBanned": false,
+          "isLeader": false
+        },
+        {
+          "monsterId": 21811,
+          "name": "Josephine",
+          "thaiName": "Josephine",
+          "element": "water",
+          "stars": 5,
+          "avatarUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0044_0_4.png",
+          "isBanned": false,
+          "isLeader": false
+        },
+        {
+          "monsterId": 21512,
+          "name": "Helena",
+          "thaiName": "Helena",
+          "element": "fire",
+          "stars": 5,
+          "avatarUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0043_1_4.png",
+          "isBanned": true,
+          "isLeader": false
+        }
+      ]
+    }
+  },
+  {
+    "id": 252233596,
+    "date": "2026-12-04 03:43:20",
+    "firstPickPlayerId": 5116071,
+    "winner": 2,
+    "player1": {
+      "playerId": 5116071,
+      "name": "Goma-boys",
+      "country": "JP",
+      "rank": 548,
+      "score": 1415,
+      "leaderId": 27612,
+      "bannedId": 18315,
+      "monsters": [
+        {
+          "monsterId": 18315,
+          "name": "Wolyung",
+          "thaiName": "Wolyung",
+          "element": "dark",
+          "stars": 5,
+          "avatarUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0029_4_3.png",
+          "isBanned": true,
+          "isLeader": false
+        },
+        {
+          "monsterId": 30311,
+          "name": "Satoru Gojo",
+          "thaiName": "Satoru Gojo",
+          "element": "water",
+          "stars": 5,
+          "avatarUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0158_1_1.png",
+          "isBanned": false,
+          "isLeader": false
+        },
+        {
+          "monsterId": 19712,
+          "name": "Okeanos",
+          "thaiName": "Okeanos",
+          "element": "fire",
+          "stars": 5,
+          "avatarUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0035_1_3.png",
+          "isBanned": false,
+          "isLeader": false
+        },
+        {
+          "monsterId": 35312,
+          "name": "Fire Elder Horn / Legolas",
+          "thaiName": "Fire Elder Horn / Legolas",
+          "element": "fire",
+          "stars": 5,
+          "avatarUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0218_1_2.png",
+          "isBanned": false,
+          "isLeader": false
+        },
+        {
+          "monsterId": 27612,
+          "name": "Kassandra",
+          "thaiName": "Kassandra",
+          "element": "fire",
+          "stars": 5,
+          "avatarUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0108_1_2.png",
+          "isBanned": false,
+          "isLeader": true
+        }
+      ]
+    },
+    "player2": {
+      "playerId": 5526254,
+      "name": "서머너즈워러쉬",
+      "country": "KR",
+      "rank": 562,
+      "score": 1413,
+      "leaderId": 16613,
+      "bannedId": 25211,
+      "monsters": [
+        {
+          "monsterId": 23711,
+          "name": "Haegang",
+          "thaiName": "Haegang",
+          "element": "water",
+          "stars": 5,
+          "avatarUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0056_1_1.png",
+          "isBanned": false,
+          "isLeader": false
+        },
+        {
+          "monsterId": 21512,
+          "name": "Helena",
+          "thaiName": "Helena",
+          "element": "fire",
+          "stars": 5,
+          "avatarUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0043_1_4.png",
+          "isBanned": false,
+          "isLeader": false
+        },
+        {
+          "monsterId": 21514,
+          "name": "Eleanor",
+          "thaiName": "Eleanor",
+          "element": "light",
+          "stars": 5,
+          "avatarUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0043_3_4.png",
+          "isBanned": false,
+          "isLeader": false
+        },
+        {
+          "monsterId": 16613,
+          "name": "Leo",
+          "thaiName": "Leo",
+          "element": "wind",
+          "stars": 5,
+          "avatarUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0025_2_0.png",
+          "isBanned": false,
+          "isLeader": true
+        },
+        {
+          "monsterId": 25211,
+          "name": "Nana",
+          "thaiName": "นานา",
+          "element": "water",
+          "stars": 5,
+          "avatarUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0075_1_1.png",
+          "isBanned": true,
+          "isLeader": false
+        }
+      ]
+    }
+  },
+  {
+    "id": 252232815,
+    "date": "2026-12-04 03:39:21",
+    "firstPickPlayerId": 16693639,
+    "winner": 2,
+    "player1": {
+      "playerId": 16693639,
+      "name": "RagingClevie",
+      "country": "TC",
+      "rank": 1016,
+      "score": 1366,
+      "leaderId": 15713,
+      "bannedId": 16111,
+      "monsters": [
+        {
+          "monsterId": 15713,
+          "name": "Seara",
+          "thaiName": "เซอาร่า",
+          "element": "wind",
+          "stars": 5,
+          "avatarUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0022_2_1.png",
+          "isBanned": false,
+          "isLeader": true
+        },
+        {
+          "monsterId": 19712,
+          "name": "Okeanos",
+          "thaiName": "Okeanos",
+          "element": "fire",
+          "stars": 5,
+          "avatarUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0035_1_3.png",
+          "isBanned": false,
+          "isLeader": false
+        },
+        {
+          "monsterId": 28911,
+          "name": "Jeongnam",
+          "thaiName": "Jeongnam",
+          "element": "water",
+          "stars": 5,
+          "avatarUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0133_1_1.png",
+          "isBanned": false,
+          "isLeader": false
+        },
+        {
+          "monsterId": 16111,
+          "name": "Anavel",
+          "thaiName": "Anavel",
+          "element": "water",
+          "stars": 5,
+          "avatarUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0022_0_4.png",
+          "isBanned": true,
+          "isLeader": false
+        },
+        {
+          "monsterId": 28613,
+          "name": "Layla",
+          "thaiName": "Layla",
+          "element": "wind",
+          "stars": 5,
+          "avatarUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0127_1_3.png",
           "isBanned": false,
           "isLeader": true
         },
@@ -2042,6 +2436,77 @@
           "stars": 5,
           "avatarUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0157_1_5.png",
           "isBanned": false,
+          "isLeader": false
+        },
+        {
+          "monsterId": 21111,
+          "name": "Psamathe",
+          "thaiName": "Psamathe",
+          "element": "water",
+          "stars": 5,
+          "avatarUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0040_0_3.png",
+          "isBanned": false,
+          "isLeader": false
+        }
+      ]
+    },
+    "player2": {
+      "playerId": 8365978,
+      "name": "Colt_45",
+      "country": "CN",
+      "rank": 1843,
+      "score": 1320,
+      "leaderId": 30713,
+      "bannedId": 22211,
+      "monsters": [
+        {
+          "monsterId": 30713,
+          "name": "Ereshion",
+          "thaiName": "Ereshion",
+          "element": "wind",
+          "stars": 5,
+          "avatarUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0161_1_3.png",
+          "isBanned": false,
+          "isLeader": true
+        },
+        {
+          "monsterId": 33211,
+          "name": "Hwoarang",
+          "thaiName": "Hwoarang",
+          "element": "water",
+          "stars": 5,
+          "avatarUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0185_1_1.png",
+          "isBanned": false,
+          "isLeader": false
+        },
+        {
+          "monsterId": 27214,
+          "name": "Kovarci",
+          "thaiName": "Kovarci",
+          "element": "light",
+          "stars": 5,
+          "avatarUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0106_1_4.png",
+          "isBanned": false,
+          "isLeader": false
+        },
+        {
+          "monsterId": 25713,
+          "name": "Dominic",
+          "thaiName": "โดมินิค",
+          "element": "wind",
+          "stars": 5,
+          "avatarUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0080_1_3.png",
+          "isBanned": false,
+          "isLeader": false
+        },
+        {
+          "monsterId": 22211,
+          "name": "Abellio",
+          "thaiName": "Abellio",
+          "element": "water",
+          "stars": 5,
+          "avatarUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0046_0_2.png",
+          "isBanned": true,
           "isLeader": false
         }
       ]
@@ -4723,13 +5188,23 @@
           "isLeader": false
         },
         {
-          "monsterId": 21214,
-          "name": "Tian Lang",
-          "thaiName": "Tian Lang",
-          "element": "light",
+          "monsterId": 24511,
+          "name": "Moore / RYU",
+          "thaiName": "Moore / RYU",
+          "element": "water",
           "stars": 5,
-          "avatarUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0041_3_4.png",
+          "avatarUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0066_1_1.png",
           "isBanned": false,
+          "isLeader": true
+        },
+        {
+          "monsterId": 26113,
+          "name": "Sonia",
+          "thaiName": "Sonia",
+          "element": "wind",
+          "stars": 5,
+          "avatarUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0087_1_3.png",
+          "isBanned": true,
           "isLeader": false
         }
       ]
@@ -4811,12 +5286,12 @@
       "bannedId": 31314,
       "monsters": [
         {
-          "monsterId": 16813,
-          "name": "Xing Zhe",
-          "thaiName": "Xing Zhe",
-          "element": "wind",
+          "monsterId": 30512,
+          "name": "Megumi Fushiguro",
+          "thaiName": "Megumi Fushiguro",
+          "element": "fire",
           "stars": 5,
-          "avatarUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0025_2_4.png",
+          "avatarUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0157_1_2.png",
           "isBanned": false,
           "isLeader": true
         },
@@ -6686,6 +7161,47 @@
           "element": "dark",
           "stars": 5,
           "avatarUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0025_4_0.png",
+          "isBanned": true,
+          "isLeader": false
+        },
+        {
+          "monsterId": 30314,
+          "name": "Satoru Gojo",
+          "thaiName": "Satoru Gojo",
+          "element": "light",
+          "stars": 5,
+          "avatarUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0158_1_4.png",
+          "isBanned": false,
+          "isLeader": true
+        }
+      ]
+    },
+    "player2": {
+      "playerId": 15351673,
+      "name": "Jallen93",
+      "country": "US",
+      "rank": 972,
+      "score": 1370,
+      "leaderId": 15714,
+      "bannedId": 24511,
+      "monsters": [
+        {
+          "monsterId": 24511,
+          "name": "Moore / RYU",
+          "thaiName": "Moore / RYU",
+          "element": "water",
+          "stars": 5,
+          "avatarUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0066_1_1.png",
+          "isBanned": true,
+          "isLeader": false
+        },
+        {
+          "monsterId": 16114,
+          "name": "Lora",
+          "thaiName": "Lora",
+          "element": "light",
+          "stars": 5,
+          "avatarUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0022_3_4.png",
           "isBanned": false,
           "isLeader": false
         },
@@ -7283,13 +7799,141 @@
           "isLeader": false
         },
         {
-          "monsterId": 16612,
-          "name": "Laika",
-          "thaiName": "Laika",
+          "monsterId": 17913,
+          "name": "Ethna",
+          "thaiName": "Ethna",
+          "element": "wind",
+          "stars": 5,
+          "avatarUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0023_2_1.png",
+          "isBanned": false,
+          "isLeader": false
+        }
+      ]
+    }
+  },
+  {
+    "id": 252227330,
+    "date": "2026-12-04 03:11:53",
+    "firstPickPlayerId": 12746272,
+    "winner": 1,
+    "player1": {
+      "playerId": 12746272,
+      "name": "El.MatadoR",
+      "country": "PT",
+      "rank": 1367,
+      "score": 1343,
+      "leaderId": 25012,
+      "bannedId": 14034,
+      "monsters": [
+        {
+          "monsterId": 23711,
+          "name": "Haegang",
+          "thaiName": "Haegang",
+          "element": "water",
+          "stars": 5,
+          "avatarUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0056_1_1.png",
+          "isBanned": false,
+          "isLeader": false
+        },
+        {
+          "monsterId": 30012,
+          "name": "7R1X",
+          "thaiName": "7R1X",
           "element": "fire",
           "stars": 5,
-          "avatarUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0025_1_0.png",
+          "avatarUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0146_1_2.png",
           "isBanned": false,
+          "isLeader": false
+        },
+        {
+          "monsterId": 25012,
+          "name": "Tomoe",
+          "thaiName": "Tomoe",
+          "element": "fire",
+          "stars": 5,
+          "avatarUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0072_1_2.png",
+          "isBanned": false,
+          "isLeader": true
+        },
+        {
+          "monsterId": 14034,
+          "name": "Eshir",
+          "thaiName": "เอเชียร์ 2A",
+          "element": "light",
+          "stars": 3,
+          "avatarUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0053_3_1.png",
+          "isBanned": true,
+          "isLeader": false
+        },
+        {
+          "monsterId": 18612,
+          "name": "Chiwu",
+          "thaiName": "Chiwu",
+          "element": "fire",
+          "stars": 5,
+          "avatarUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0031_1_1.png",
+          "isBanned": false,
+          "isLeader": false
+        }
+      ]
+    },
+    "player2": {
+      "playerId": 21981404,
+      "name": "똥강아지",
+      "country": "US",
+      "rank": 2221,
+      "score": 1307,
+      "leaderId": 15713,
+      "bannedId": 16111,
+      "monsters": [
+        {
+          "monsterId": 15713,
+          "name": "Seara",
+          "thaiName": "เซอาร่า",
+          "element": "wind",
+          "stars": 5,
+          "avatarUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0022_2_1.png",
+          "isBanned": false,
+          "isLeader": true
+        },
+        {
+          "monsterId": 18314,
+          "name": "Yeonhong",
+          "thaiName": "Yeonhong",
+          "element": "light",
+          "stars": 5,
+          "avatarUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0029_3_3.png",
+          "isBanned": false,
+          "isLeader": false
+        },
+        {
+          "monsterId": 23712,
+          "name": "Jeogun",
+          "thaiName": "Jeogun",
+          "element": "fire",
+          "stars": 5,
+          "avatarUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0056_1_2.png",
+          "isBanned": false,
+          "isLeader": false
+        },
+        {
+          "monsterId": 19712,
+          "name": "Okeanos",
+          "thaiName": "Okeanos",
+          "element": "fire",
+          "stars": 5,
+          "avatarUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0035_1_3.png",
+          "isBanned": false,
+          "isLeader": false
+        },
+        {
+          "monsterId": 16111,
+          "name": "Anavel",
+          "thaiName": "Anavel",
+          "element": "water",
+          "stars": 5,
+          "avatarUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0022_0_4.png",
+          "isBanned": true,
           "isLeader": false
         }
       ]
