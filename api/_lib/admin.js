@@ -342,6 +342,8 @@ const DATA_FILES = {
   skills: path.resolve(process.cwd(), 'src/data/monsterSkillsData.json'),
   mdc: path.resolve(process.cwd(), 'src/data/allMdcData.json'),
   patches: path.resolve(process.cwd(), 'src/data/balancePatchAi.json'),
+  balancePatches: path.resolve(process.cwd(), 'src/data/balancePatches.json'),
+  balancePatchDetails: path.resolve(process.cwd(), 'src/data/balancePatchDetails.json'),
   summaries: path.resolve(process.cwd(), 'src/data/swrtPlayerSummaries.json'),
   cutoffs: path.resolve(process.cwd(), 'src/data/swrtRankCutoffs.json'),
 };
@@ -359,6 +361,8 @@ export function datasetReport() {
   const skills = readJson(DATA_FILES.skills);
   const mdc = readJson(DATA_FILES.mdc);
   const patches = readJson(DATA_FILES.patches);
+  const balancePatches = readJson(DATA_FILES.balancePatches);
+  const balancePatchDetails = readJson(DATA_FILES.balancePatchDetails);
   const summaries = readJson(DATA_FILES.summaries);
   const cutoffs = readJson(DATA_FILES.cutoffs);
   const skillList = Array.isArray(skills) ? skills : Object.values(skills || {});
@@ -367,12 +371,26 @@ export function datasetReport() {
   const noArt = monsterList.filter((m) => !(m.avatarUrl || m.imageUrl)).length;
   let shards = 0;
   try { shards = fs.readdirSync(path.resolve(process.cwd(), 'public/data/swrt-matches')).filter((f) => f.endsWith('.json')).length; } catch { /* none */ }
+  let localPortraits = 0;
+  try { localPortraits = fs.readdirSync(path.resolve(process.cwd(), 'public/images/monsters')).filter((f) => f.endsWith('.png')).length; } catch { /* none */ }
+  const bpList = Array.isArray(balancePatches) ? balancePatches : [];
+  const latestBp = bpList[0] || null;
+  const detailKeys = Object.keys(balancePatchDetails || {}).sort((a, b) => Number(b) - Number(a));
+  const latestPatchId = detailKeys[0] || null;
   return {
     players: { ...(players?.meta || {}), file: fileInfo(DATA_FILES.players) },
     guardianMeta: { ...(meta?.meta || {}), monsters: Object.keys(meta?.monsters || {}).length, file: fileInfo(DATA_FILES.meta) },
-    monsters: { count: monsterList.length, withoutArt: noArt, file: fileInfo(DATA_FILES.monsters) },
+    monsters: { count: monsterList.length, withoutArt: noArt, localPortraits, file: fileInfo(DATA_FILES.monsters) },
     skills: { count: skillList.length, translated, file: fileInfo(DATA_FILES.skills) },
     mdc: { count: Array.isArray(mdc) ? mdc.length : Object.keys(mdc || {}).length, file: fileInfo(DATA_FILES.mdc) },
+    balancePatches: {
+      count: bpList.length,
+      detailedCount: detailKeys.length,
+      latestPatchId,
+      latestDate: latestBp?.date || null,
+      latestChanges: latestPatchId ? (balancePatchDetails?.[latestPatchId]?.length || 0) : 0,
+      file: fileInfo(DATA_FILES.balancePatches),
+    },
     patches: { count: Object.keys(patches?.patches || {}).length, updatedAt: patches?.meta?.updatedAt || null, model: patches?.meta?.model || null, file: fileInfo(DATA_FILES.patches) },
     playerSummaries: { count: Object.keys(summaries?.players || {}).length, updatedAt: summaries?.meta?.updatedAt || null, file: fileInfo(DATA_FILES.summaries) },
     cutoffs: { nowTime: cutoffs?.now?.nowTime || null, file: fileInfo(DATA_FILES.cutoffs) },

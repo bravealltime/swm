@@ -173,7 +173,7 @@ function Overview({ status, onTab }) {
         <Stat label="คำถาม AI (24 ชม.)" value={s ? s.calls : '-'} sub={s ? `ผิดพลาด ${s.errors} • เฉลี่ย ${(s.avgMs / 1000).toFixed(1)} วิ` : ai.stats?.error === 'TABLE_MISSING' ? 'ยังไม่ได้สร้างตาราง ai_logs' : ai.stats?.error || ''} tone="text-amber-300" />
         <Stat label="ผู้ใช้ที่ถาม AI (24 ชม.)" value={s ? s.users : '-'} sub="เฉพาะที่เข้าสู่ระบบ" tone="text-cyan-300" />
         <Stat label="ผู้เล่น RTA ในระบบ" value={data.players?.players?.toLocaleString?.() || '-'} sub={data.players?.fetchedAt ? `ดึงเมื่อ ${ago(data.players.fetchedAt)}` : '-'} tone="text-emerald-300" />
-        <Stat label="มอนสเตอร์ / สกิลแปลไทย" value={`${data.monsters?.count || 0} / ${data.skills?.translated || 0}`} sub={`ไม่มีรูป ${data.monsters?.withoutArt || 0} ตัว`} tone="text-fuchsia-300" />
+        <Stat label="มอนสเตอร์ / สกิลแปลไทย" value={`${data.monsters?.count || 0} / ${data.skills?.translated || 0}`} sub={`รูปในเครื่อง ${data.monsters?.localPortraits || 0} • ไม่มีรูป ${data.monsters?.withoutArt || 0}`} tone="text-fuchsia-300" />
       </div>
 
       <div className="grid md:grid-cols-2 xl:grid-cols-3 gap-3">
@@ -383,7 +383,8 @@ function DataPanel({ status, onNavigate }) {
     ['ดัชนีผู้เล่น RTA', `${d.players?.players || 0} คน • ${d.players?.replaysScanned || 0} รีเพลย์ • ${d.matchShards} shards`, d.players?.fetchedAt, d.players?.file],
     ['เมต้า Guardian (เลือก/ชนะ/แบน)', `${d.guardianMeta?.monsters || 0} มอนสเตอร์`, d.guardianMeta?.fetchedAt, d.guardianMeta?.file],
     ['เส้นแบ่งแรงค์ RTA', d.cutoffs?.nowTime ? `ณ ${d.cutoffs.nowTime}` : '-', null, d.cutoffs?.file],
-    ['แคตตาล็อกมอนสเตอร์', `${d.monsters?.count || 0} ตัว • ไม่มีรูป ${d.monsters?.withoutArt || 0}`, null, d.monsters?.file],
+    ['แคตตาล็อกมอนสเตอร์', `${d.monsters?.count || 0} ตัว • รูปในเครื่อง ${d.monsters?.localPortraits || 0} PNG • ไม่มีลิงก์รูป ${d.monsters?.withoutArt || 0}`, null, d.monsters?.file],
+    ['แพตช์สมดุลมอนสเตอร์ (SWGT)', `${d.balancePatches?.count || 0} แพตช์ • ล่าสุด #${d.balancePatches?.latestPatchId || '-'} (${d.balancePatches?.latestChanges || 0} รายการ)`, d.balancePatches?.latestDate, d.balancePatches?.file],
     ['สกิล (แปลไทย)', `${d.skills?.translated || 0} / ${d.skills?.count || 0} ตัว`, null, d.skills?.file],
     ['ทีมตั้งรับ 3MDC', `${d.mdc?.count || 0} ทีม`, null, d.mdc?.file],
     ['สรุปแพตช์โดย AI', `${d.patches?.count || 0} แพตช์ • ${d.patches?.model || '-'}`, d.patches?.updatedAt, d.patches?.file],
@@ -815,8 +816,8 @@ function JobsPanel({ status }) {
     <div className="space-y-4">
       <div className={`${card} p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3`}>
         <div className="text-sm">
-          <div className="font-bold text-white flex items-center gap-2"><GitBranch className="w-4 h-4 text-cyan-300" /> อัปเดตข้อมูล RTA + สรุป AI (ทุกคืน 03:00)</div>
-          <div className="text-xs text-slate-400 mt-0.5">GitHub Actions: ดึงผู้เล่น/รีเพลย์/เมต้า → สร้างสรุป AI → commit → Vercel deploy • {gh.repo}</div>
+          <div className="font-bold text-white flex items-center gap-2"><GitBranch className="w-4 h-4 text-cyan-300" /> อัปเดตข้อมูลเกม + RTA + สรุป AI (ทุกคืน 03:00)</div>
+          <div className="text-xs text-slate-400 mt-0.5">GitHub Actions: สแกนแพตช์/มอนสเตอร์/รูปใหม่ → ดึง RTA/รีเพลย์ → สร้างสรุป AI → commit → Vercel deploy • {gh.repo}</div>
           {msg && <div className={`text-xs mt-1 ${msg.ok ? 'text-emerald-300' : 'text-rose-300'}`}>{msg.text}</div>}
         </div>
         <div className="flex items-center gap-2 shrink-0">
