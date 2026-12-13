@@ -1,6 +1,6 @@
 {
   "now": {
-    "nowTime": "2026-12-09 12:26:43",
+    "nowTime": "2026-12-13 16:17:56",
     "c1": {
       "level": 3001,
       "rank": 0,
@@ -23,31 +23,58 @@
     },
     "s2": {
       "level": 3501,
-      "rank": 7519,
-      "score": 1181
+      "rank": 7512,
+      "score": 1193
     },
     "s3": {
       "level": 3502,
-      "rank": 5018,
-      "score": 1240
+      "rank": 5009,
+      "score": 1254
     },
     "g1": {
       "level": 3503,
-      "rank": 3001,
-      "score": 1303
+      "rank": 3002,
+      "score": 1318
     },
     "g2": {
       "level": 4001,
-      "rank": 832,
+      "rank": 911,
       "score": 1400
     },
     "g3": {
       "level": 4002,
-      "rank": 203,
+      "rank": 270,
       "score": 1500
     }
   },
   "history": [
+    {
+      "id": 535,
+      "time": "2026-12-13",
+      "g1Score": 1316,
+      "g2Score": 1400,
+      "g3Score": 1500,
+      "topScore": 1546,
+      "createTime": "2026-12-13 01:45:10"
+    },
+    {
+      "id": 523,
+      "time": "2026-12-12",
+      "g1Score": 1314,
+      "g2Score": 1400,
+      "g3Score": 1500,
+      "topScore": 1547,
+      "createTime": "2026-12-12 17:40:37"
+    },
+    {
+      "id": 500,
+      "time": "2026-12-10",
+      "g1Score": 1305,
+      "g2Score": 1400,
+      "g3Score": 1500,
+      "topScore": 1545,
+      "createTime": "2026-12-10 08:01:29"
+    },
     {
       "id": 499,
       "time": "2025-12-20",
@@ -83,33 +110,6 @@
       "g3Score": 1917,
       "topScore": 1954,
       "createTime": "2025-12-17 15:00:00"
-    },
-    {
-      "id": 495,
-      "time": "2025-12-16",
-      "g1Score": 1739,
-      "g2Score": 1816,
-      "g3Score": 1916,
-      "topScore": 1954,
-      "createTime": "2025-12-16 15:00:00"
-    },
-    {
-      "id": 494,
-      "time": "2025-12-15",
-      "g1Score": 1737,
-      "g2Score": 1813,
-      "g3Score": 1913,
-      "topScore": 1954,
-      "createTime": "2025-12-15 15:00:00"
-    },
-    {
-      "id": 493,
-      "time": "2025-12-14",
-      "g1Score": 1735,
-      "g2Score": 1811,
-      "g3Score": 1906,
-      "topScore": 1953,
-      "createTime": "2025-12-14 15:00:00"
     }
   ]
 }
