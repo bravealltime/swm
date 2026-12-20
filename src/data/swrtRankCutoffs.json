@@ -1,6 +1,6 @@
 {
   "now": {
-    "nowTime": "2026-12-13 16:17:56",
+    "nowTime": "2026-12-20 06:39:28",
     "c1": {
       "level": 3001,
       "rank": 0,
@@ -23,28 +23,28 @@
     },
     "s2": {
       "level": 3501,
-      "rank": 7512,
-      "score": 1193
+      "rank": 7501,
+      "score": 1218
     },
     "s3": {
       "level": 3502,
-      "rank": 5009,
-      "score": 1254
+      "rank": 5008,
+      "score": 1310
     },
     "g1": {
       "level": 3503,
-      "rank": 3002,
-      "score": 1318
+      "rank": 3001,
+      "score": 1340
     },
     "g2": {
       "level": 4001,
-      "rank": 911,
-      "score": 1400
+      "rank": 1002,
+      "score": 1416
     },
     "g3": {
       "level": 4002,
-      "rank": 270,
-      "score": 1500
+      "rank": 301,
+      "score": 1522
     }
   },
   "history": [

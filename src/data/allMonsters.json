@@ -341,6 +341,24 @@
     "imageUrl": "/images/monsters/unit_icon_0014_3_2.png"
   },
   {
+    "id": "m-36812",
+    "com2usId": "36812",
+    "name": "Aldebaran",
+    "thaiName": "Aldebaran",
+    "unawakenedName": "Aldebaran",
+    "family": "Aldebaran",
+    "thaiFamily": "Aldebaran",
+    "element": "fire",
+    "stars": 5,
+    "archetype": "HP",
+    "leaderSkill": "เพิ่ม ความแม่นยำ (ACC) ของมอนสเตอร์ฝ่ายเรา ในอารีน่า (Arena) ขึ้น 55%",
+    "role": "สายเลือด (HP)",
+    "suggestedRunes": "Violent/Will หรือ Despair/Revenge (SPD/HP%/HP%)",
+    "avatarUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0243_1_2.png",
+    "imageUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0243_1_2.png",
+    "source": "swarfarm_auto"
+  },
+  {
     "id": "m-30114",
     "com2usId": "30114",
     "name": "Alesia",
@@ -925,6 +943,24 @@
     "suggestedRunes": "Violent/Will หรือ Rage/Blade (ATK%/CRIT DMG/ATK%)",
     "avatarUrl": "/images/monsters/unit_icon_0019_0_2.png",
     "imageUrl": "/images/monsters/unit_icon_0019_0_2.png"
+  },
+  {
+    "id": "m-36913",
+    "com2usId": "36913",
+    "name": "Arielle",
+    "thaiName": "Arielle",
+    "unawakenedName": "Arielle",
+    "family": "Arielle",
+    "thaiFamily": "Arielle",
+    "element": "wind",
+    "stars": 4,
+    "archetype": "Support",
+    "leaderSkill": "เพิ่ม พลังป้องกัน (DEF) ของมอนสเตอร์ฝ่ายเรา ในทุกคอนเทนต์การต่อสู้ ขึ้น 25%",
+    "role": "ซัพพอร์ต (Support)",
+    "suggestedRunes": "Swift/Will หรือ Violent/Will (SPD/HP%/HP%)",
+    "avatarUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0242_1_3.png",
+    "imageUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0242_1_3.png",
+    "source": "swarfarm_auto"
   },
   {
     "id": "m-10414",
@@ -2449,6 +2485,24 @@
     "suggestedRunes": "Violent/Will หรือ Rage/Blade (ATK%/CRIT DMG/ATK%)",
     "avatarUrl": "/images/monsters/unit_icon_0022_2_4.png",
     "imageUrl": "/images/monsters/unit_icon_0022_2_4.png"
+  },
+  {
+    "id": "m-36915",
+    "com2usId": "36915",
+    "name": "Charon",
+    "thaiName": "Charon",
+    "unawakenedName": "Charon",
+    "family": "Charon",
+    "thaiFamily": "Charon",
+    "element": "dark",
+    "stars": 4,
+    "archetype": "Support",
+    "leaderSkill": "เพิ่ม ความเร็วโจมตี (SPD) ของมอนสเตอร์ฝ่ายเรา ในทุกคอนเทนต์การต่อสู้ ขึ้น 19%",
+    "role": "ซัพพอร์ต (Support)",
+    "suggestedRunes": "Swift/Will หรือ Violent/Will (SPD/HP%/HP%)",
+    "avatarUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0242_1_5.png",
+    "imageUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0242_1_5.png",
+    "source": "swarfarm_auto"
   },
   {
     "id": "m-18313",
@@ -4037,6 +4091,24 @@
     "imageUrl": "/images/monsters/unit_icon_0006_2_1.png"
   },
   {
+    "id": "m-36813",
+    "com2usId": "36813",
+    "name": "Deneb",
+    "thaiName": "Deneb",
+    "unawakenedName": "Deneb",
+    "family": "Deneb",
+    "thaiFamily": "Deneb",
+    "element": "wind",
+    "stars": 5,
+    "archetype": "Attack",
+    "leaderSkill": "เพิ่ม อัตราคริติคอล (CRI Rate) ของมอนสเตอร์ฝ่ายเรา ในอารีน่า (Arena) ขึ้น 33%",
+    "role": "ตัวทำดาเมจ (Attack)",
+    "suggestedRunes": "Violent/Will หรือ Rage/Blade (ATK%/CRIT DMG/ATK%)",
+    "avatarUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0243_1_3.png",
+    "imageUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0243_1_3.png",
+    "source": "swarfarm_auto"
+  },
+  {
     "id": "m-30712",
     "com2usId": "30712",
     "name": "Deragron",
@@ -5433,6 +5505,24 @@
     "suggestedRunes": "Violent/Will หรือ Rage/Blade (ATK%/CRIT DMG/ATK%)",
     "avatarUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0132_1_4.png",
     "imageUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0132_1_4.png"
+  },
+  {
+    "id": "m-36911",
+    "com2usId": "36911",
+    "name": "Europa",
+    "thaiName": "Europa",
+    "unawakenedName": "Europa",
+    "family": "Europa",
+    "thaiFamily": "Europa",
+    "element": "water",
+    "stars": 4,
+    "archetype": "Support",
+    "leaderSkill": "เพิ่ม อัตราคริติคอล (CRI Rate) ของมอนสเตอร์ฝ่ายเรา ในทุกคอนเทนต์การต่อสู้ ขึ้น 19%",
+    "role": "ซัพพอร์ต (Support)",
+    "suggestedRunes": "Swift/Will หรือ Violent/Will (SPD/HP%/HP%)",
+    "avatarUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0242_1_1.png",
+    "imageUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0242_1_1.png",
+    "source": "swarfarm_auto"
   },
   {
     "id": "m-13914",
@@ -7540,6 +7630,24 @@
     "source": "swarfarm"
   },
   {
+    "id": "m-36811",
+    "com2usId": "36811",
+    "name": "Hadar",
+    "thaiName": "Hadar",
+    "unawakenedName": "Hadar",
+    "family": "Hadar",
+    "thaiFamily": "Hadar",
+    "element": "water",
+    "stars": 5,
+    "archetype": "HP",
+    "leaderSkill": "เพิ่ม พลังป้องกัน (DEF) ของมอนสเตอร์ฝ่ายเรา ในอารีน่า (Arena) ขึ้น 44%",
+    "role": "สายเลือด (HP)",
+    "suggestedRunes": "Violent/Will หรือ Despair/Revenge (SPD/HP%/HP%)",
+    "avatarUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0243_1_1.png",
+    "imageUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0243_1_1.png",
+    "source": "swarfarm_auto"
+  },
+  {
     "id": "m-23711",
     "com2usId": "23711",
     "name": "Haegang",
@@ -8369,6 +8477,24 @@
     "imageUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0177_1_4.png"
   },
   {
+    "id": "m-36914",
+    "com2usId": "36914",
+    "name": "Hyperion",
+    "thaiName": "Hyperion",
+    "unawakenedName": "Hyperion",
+    "family": "Hyperion",
+    "thaiFamily": "Hyperion",
+    "element": "light",
+    "stars": 4,
+    "archetype": "Support",
+    "leaderSkill": "เพิ่ม พลังชีวิต (HP) ของมอนสเตอร์ฝ่ายเรา ในทุกคอนเทนต์การต่อสู้ ขึ้น 25%",
+    "role": "ซัพพอร์ต (Support)",
+    "suggestedRunes": "Swift/Will หรือ Violent/Will (SPD/HP%/HP%)",
+    "avatarUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0242_1_4.png",
+    "imageUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0242_1_4.png",
+    "source": "swarfarm_auto"
+  },
+  {
     "id": "m-27914",
     "com2usId": "27914",
     "name": "Ian / Ezio",
@@ -8611,6 +8737,24 @@
     "avatarUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0170_1_5.png",
     "imageUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0170_1_5.png",
     "source": "swarfarm"
+  },
+  {
+    "id": "m-36912",
+    "com2usId": "36912",
+    "name": "Io",
+    "thaiName": "Io",
+    "unawakenedName": "Io",
+    "family": "Io",
+    "thaiFamily": "Io",
+    "element": "fire",
+    "stars": 4,
+    "archetype": "Support",
+    "leaderSkill": "เพิ่ม ความต้านทาน (RES) ของมอนสเตอร์ฝ่ายเรา ในทุกคอนเทนต์การต่อสู้ ขึ้น 30%",
+    "role": "ซัพพอร์ต (Support)",
+    "suggestedRunes": "Swift/Will หรือ Violent/Will (SPD/HP%/HP%)",
+    "avatarUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0242_1_2.png",
+    "imageUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0242_1_2.png",
+    "source": "swarfarm_auto"
   },
   {
     "id": "m-15314",
@@ -16738,6 +16882,24 @@
     "imageUrl": "/images/monsters/unit_icon_0037_1_3.png"
   },
   {
+    "id": "m-36814",
+    "com2usId": "36814",
+    "name": "Sirius",
+    "thaiName": "Sirius",
+    "unawakenedName": "Sirius",
+    "family": "Sirius",
+    "thaiFamily": "Sirius",
+    "element": "light",
+    "stars": 5,
+    "archetype": "HP",
+    "leaderSkill": "เพิ่ม พลังชีวิต (HP) ของมอนสเตอร์ฝ่ายเรา ในอารีน่า (Arena) ขึ้น 44%",
+    "role": "สายเลือด (HP)",
+    "suggestedRunes": "Violent/Will หรือ Despair/Revenge (SPD/HP%/HP%)",
+    "avatarUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0243_1_4.png",
+    "imageUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0243_1_4.png",
+    "source": "swarfarm_auto"
+  },
+  {
     "id": "m-12131",
     "com2usId": "12131",
     "name": "Sisroo",
@@ -17802,6 +17964,24 @@
     "avatarUrl": "/images/monsters/unit_icon_0018_4_4.png",
     "imageUrl": "/images/monsters/unit_icon_0018_4_4.png",
     "source": "swarfarm"
+  },
+  {
+    "id": "m-36815",
+    "com2usId": "36815",
+    "name": "Thuban",
+    "thaiName": "Thuban",
+    "unawakenedName": "Thuban",
+    "family": "Thuban",
+    "thaiFamily": "Thuban",
+    "element": "dark",
+    "stars": 5,
+    "archetype": "Attack",
+    "leaderSkill": "เพิ่ม พลังโจมตี (ATK) ของมอนสเตอร์ฝ่ายเรา ในอารีน่า (Arena) ขึ้น 44%",
+    "role": "ตัวทำดาเมจ (Attack)",
+    "suggestedRunes": "Violent/Will หรือ Rage/Blade (ATK%/CRIT DMG/ATK%)",
+    "avatarUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0243_1_5.png",
+    "imageUrl": "https://do9d4mpqk497d.cloudfront.net/common/images/monsters36/unit_icon_0243_1_5.png",
+    "source": "swarfarm_auto"
   },
   {
     "id": "m-21214",
